@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doğum Günü Sürprizi</title>
+<style>
+body { background:#FFC0CB; display:flex; justify-content:center; align-items:center; height:100vh; margin:0; font-family:Arial,sans-serif; overflow:hidden; }
+.card { background:#fff8dc; padding:40px; border-radius:20px; text-align:center; position:relative; }
+.heart { position:absolute; font-size:24px; animation:float 3s ease-in-out infinite; }
+@keyframes float { 0%,100%{ transform:translateY(0) scale(1); } 50%{ transform:translateY(-20px) scale(1.2); } }
+</style>
+</head>
+<body>
+<div class="card">
+<pre>
+Adını her düşündüğümde yanaklarım kızarıyor,
+Sanki kalbim, sana bakarken yakalanmış gibi.
+Bir tebessümün, dünyamı değiştirmeye yetiyor,
+Çünkü sen varsın, her şey seninle güzel oluyor.
+
+Ne zaman göz göze gelsek,
+Kelimelerim diz çöküyor dudaklarımda.
+Beceriksizce bakıyorum sana,
+Ama içimden milyonlarca sevda kelimesi geçiyor.
+
+Sen yanımdayken, kendimi eksiksiz hissediyorum,
+Sanki bütün hatalarımı sen siliyorsun.
+Seninle konuşmak bile mucize gibi,
+Kendi değerimi bile senin yanında öğreniyorum.
+
+Bil ki, sen sadece güzel değilsin,
+Sen benim en kıymetli şarkımsın.
+Ve itiraf ediyorum utanarak:
+Sana bakınca, dünyada başka hiçbir şey umurumda değil.
+</pre>
+</div>
+<script>
+function createHeart(){
+  const heart=document.createElement('div');
+  heart.className='heart';
+  heart.textContent='💗';
+  heart.style.left=Math.random()*90+'%';
+  heart.style.top=Math.random()*90+'%';
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),4000);
+}
+setInterval(createHeart,300);
+</script>
+</body>
+</html>
